@@ -1,0 +1,4 @@
+{
+    "circom.compilerPath": "/usr/local/bin/circom",
+    "circom.snarkjsPath": "/usr/local/bin/snarkjs"
+}

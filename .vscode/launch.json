@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Start Fabric Network",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/fabric-samples/test-network/network.sh",
+            "args": ["up", "createChannel", "-c", "mychannel", "-ca"]
+        }
+    ]
+}

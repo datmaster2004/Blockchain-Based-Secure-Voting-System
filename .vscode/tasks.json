@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build SEAL demo",
+            "type": "shell",
+            "command": "cl.exe",
+            "args": [
+                "/Fe:",
+                "seal_demo.exe",
+                "main.cpp",
+                "/I", "C:/SEAL/native/src",
+                "/link", "/LIBPATH:C:/SEAL/native/lib/Release", "seal.lib"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
